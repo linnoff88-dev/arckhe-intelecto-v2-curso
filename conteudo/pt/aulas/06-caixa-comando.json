@@ -1,0 +1,243 @@
+{
+  "slug": "caixa-comando",
+  "num": 6,
+  "menu": "Caixa por comando",
+  "titulo": "Cada comando numa caixa sem internet",
+  "titulo_curto": "Caixa por comando",
+  "minutos": 14,
+  "lead": "A aprovação decide se um comando começa; o executor caixa decide onde ele roda. Docker usa uma imagem, o molde da caixa, para criar um container isolado. Só a área de trabalho entra em /trabalho, sem rede nem variáveis do terminal (valores com nome, como chaves guardadas nessa sessão). Saída 0 significa que o comando terminou sem erro.",
+  "objetivo": "Rodar uma leitura pelo executor caixa e encontrar “[na caixa, saída 0]” na resposta.",
+  "competencias": [
+    "caixa-comando-compreender",
+    "caixa-comando-praticar"
+  ],
+  "aprende": [
+    {
+      "t": "Separar decisão de isolamento",
+      "icone": "check"
+    },
+    {
+      "t": "Ligar o executor Docker",
+      "icone": "check"
+    },
+    {
+      "t": "Conferir a saída e os limites",
+      "icone": "check"
+    }
+  ],
+  "hero_alt": "Fotografia editorial que representa cada comando numa caixa sem internet.",
+  "secoes": [
+    {
+      "tipo": "diagrama",
+      "titulo": "Um comando aprovado, um container",
+      "sub": "A caixa é opcional e vale para cada comando do INTELECTO.",
+      "nos": [
+        {
+          "titulo": "Pedido",
+          "sub": "você solicita",
+          "icone": "usuario",
+          "detalhe": "O assistente transforma o pedido em ferramenta; a trava decide se é livre, aprovar ou bloqueado."
+        },
+        {
+          "titulo": "Portão",
+          "sub": "sua decisão",
+          "icone": "portao",
+          "detalhe": "Comandos que não são só leitura precisam de aprovação. Bloqueados não chegam ao executor."
+        },
+        {
+          "titulo": "Container Docker",
+          "sub": "sem rede",
+          "icone": "caixa",
+          "detalhe": "Usa --network none, limites de recursos, sem privilégios e apenas a área montada em /trabalho."
+        },
+        {
+          "titulo": "Resposta",
+          "sub": "resultado visível",
+          "icone": "check",
+          "detalhe": "O assistente recebe o resultado e o código de saída. “saída 0” quer dizer que o comando terminou sem erro; o prefixo “[na caixa, saída 0]” identifica o executor."
+        }
+      ],
+      "legenda": "Clique em cada parte para ver sua função."
+    },
+    {
+      "tipo": "passos",
+      "titulo": "O que a caixa alcança",
+      "sub": "Clique em cada etapa para ver o que fazer.",
+      "passos": [
+        {
+          "titulo": "Área de trabalho",
+          "sub": "montagem única",
+          "texto": [
+            "Somente ~/.intelecto2/area entra como pasta de trabalho em /trabalho. O cofre, ~/.ssh e outras pastas pessoais não são montados."
+          ]
+        },
+        {
+          "titulo": "Rede",
+          "sub": "fechada",
+          "texto": [
+            "O comando Docker usa --network none: uma tarefa que depende da internet não funciona nesse executor. No Ubuntu, instale o pacote docker.io, dê acesso ao usuário e saia da sessão para entrar novamente. No macOS, instale Docker Desktop em docker.com. Confira com hello-world antes da conversa."
+          ]
+        },
+        {
+          "titulo": "Recursos",
+          "sub": "limitados",
+          "texto": [
+            "O código define memória, CPU, processos, tempo e saída máxima. Isso reduz o estrago de um erro, mas container não é máquina virtual."
+          ]
+        },
+        {
+          "titulo": "Modelo",
+          "sub": "fora da caixa",
+          "texto": [
+            "Ollama responde fora do container. A caixa isola o comando que o assistente executa, não o processo inteiro da conversa."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Ative e prove",
+      "sub": "Ubuntu: instale o pacote docker.io, entre novamente na sessão e prove com hello-world. No macOS, instale Docker Desktop em docker.com; depois rode o mesmo hello-world. O manual oficial do Docker está nos links extras.",
+      "blocos": [
+        {
+          "rot": "Ubuntu · instalar Docker",
+          "icone": "terminal",
+          "conteudo": "sudo apt install -y docker.io\nsudo usermod -aG docker $USER\n# Saia da sessão e entre novamente antes do teste."
+        },
+        {
+          "rot": "macOS · instalar Docker Desktop",
+          "icone": "terminal",
+          "conteudo": "https://www.docker.com/products/docker-desktop/"
+        },
+        {
+          "rot": "Terminal · provar Docker após entrar de novo",
+          "icone": "terminal",
+          "conteudo": "docker run --rm hello-world"
+        },
+        {
+          "rot": "Terminal · preparar a imagem (molde da caixa)",
+          "icone": "terminal",
+          "conteudo": "docker pull python:3.12-slim"
+        },
+        {
+          "rot": "Terminal · criar arquivo de prova na área",
+          "icone": "terminal",
+          "conteudo": "echo oi > ~/.intelecto2/area/teste.txt"
+        },
+        {
+          "rot": "Terminal · conversar com executor caixa",
+          "icone": "terminal",
+          "conteudo": "cd ~/intelecto-v2\npython3 -m intelecto conversar --provedor mock --executor caixa"
+        },
+        {
+          "rot": "Na conversa · conferir a área e a caixa",
+          "icone": "terminal",
+          "conteudo": "rode: ls /trabalho\nrode: pwd"
+        },
+        {
+          "rot": "Terminal · ver o registro",
+          "icone": "terminal",
+          "conteudo": "python3 -m intelecto auditoria -n 20"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "Saída real da caixa por comando · 13/11/2026",
+            "html": "<pre>intelecto&gt; Feito. Resultado de rodar_comando: [na caixa, saída 0] /trabalho</pre><p>Capturada com <code>--executor caixa</code> e cérebro mock. Com um modelo de verdade, o texto em volta muda; procure <code>[na caixa, saída 0] /trabalho</code>.</p>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Prove a caixa",
+      "sub": "Faça na ordem e marque apenas depois de conferir o resultado.",
+      "exercicios": [
+        {
+          "id": "1",
+          "titulo": "Veja a etiqueta da saída",
+          "min": 6,
+          "texto": "Com Docker ligado, abra a conversa com --provedor mock --executor caixa e peça “rode: pwd”. O mock chama rodar_comando. Se usar um modelo real, só conte como prova se ele chamar a ferramenta.",
+          "pronto": "A saída contém “[na caixa, saída 0] /trabalho” numa linha; isso prova que o comando rodou dentro da caixa."
+        },
+        {
+          "id": "2",
+          "titulo": "Confira o alcance",
+          "min": 5,
+          "texto": "Antes de comparar, rode no terminal echo oi > ~/.intelecto2/area/teste.txt. Na conversa com executor caixa, peça “rode: ls /trabalho”. Confira também a auditoria. Não copie senhas para a área.",
+          "pronto": "A resposta de ls /trabalho mostra teste.txt, o arquivo criado na sua área; a auditoria registra o comando."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira se entendeu",
+      "sub": "Escolha antes de abrir o comentário. Se errar, use o link para rever.",
+      "perguntas": [
+        {
+          "p": "Que parte da operação o executor caixa isola?",
+          "opcoes": [
+            "A conversa inteira do Ollama",
+            "Cada comando executado",
+            "A instalação do Telegram"
+          ],
+          "certa": 1,
+          "explica": "O executor é chamado para cada comando. O cérebro e a conversa ficam fora do container.",
+          "ref": "diagrama"
+        },
+        {
+          "p": "Qual opção do Docker fecha a rede?",
+          "opcoes": [
+            "--network none",
+            "--env TOKEN",
+            "--privileged --network host"
+          ],
+          "certa": 0,
+          "explica": "O código monta o comando com --network none. As outras opções abririam alcance.",
+          "ref": "passos"
+        },
+        {
+          "p": "O que significa saída 0 na etiqueta?",
+          "opcoes": [
+            "A memória do assistente ficou vazia",
+            "O bot foi aprovado",
+            "O comando terminou sem erro"
+          ],
+          "certa": 2,
+          "explica": "É o código de saída do processo dentro da caixa; a etiqueta também identifica o executor.",
+          "ref": "codigo"
+        }
+      ]
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Leve desta aula",
+      "itens": [
+        {
+          "t": "Portão + caixa",
+          "texto": "A aprovação decide se roda; Docker limita onde roda."
+        },
+        {
+          "t": "Prova visível",
+          "texto": "A resposta identifica “[na caixa, saída 0]” quando a execução termina bem."
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Fontes e próximos passos",
+      "links": [
+        {
+          "t": "Executor caixa no guia do INTELECTO",
+          "href": "https://inematds.github.io/intelecto-v2/guia/"
+        },
+        {
+          "t": "Guia oficial de instalação do Docker Engine",
+          "href": "https://docs.docker.com/engine/install/"
+        }
+      ]
+    }
+  ]
+}
