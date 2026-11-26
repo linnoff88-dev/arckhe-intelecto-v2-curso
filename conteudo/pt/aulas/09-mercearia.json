@@ -5,7 +5,7 @@
   "titulo": "Monte o seu: a mercearia e o meu-assistente.md",
   "titulo_curto": "Monte o seu",
   "minutos": 18,
-  "lead": "O INTELECTO v2 já funciona. A mercearia ajuda a escolher o que acrescentar: ela monta um arquivo .md com os ingredientes, o estado de cada um no projeto e regras para um agente de programação. Você pode só ler um exemplo pronto, sem usar agente ou gastar créditos.",
+  "lead": "O INTELECTO v2 já funciona. A mercearia ajuda a escolher o que acrescentar: ela monta um arquivo .md com os ingredientes, o estado de cada um no projeto e regras para um agente de programaçêo. Você pode só ler um exemplo pronto, sem usar agente ou gastar créditos.",
   "objetivo": "Escolher um exemplo, interpretar os marcadores do .md e dizer o que já existe e o que ainda precisa ser implementado.",
   "competencias": [
     "mercearia-interpretar",
@@ -37,7 +37,7 @@
           "titulo": "Escolher",
           "sub": "ingredientes",
           "icone": "lista",
-          "detalhe": "Na mercearia, escolha nos oito corredores ou carregue um dos cinco exemplos prontos. São 144 ingredientes de 12 projetos de agentes."
+          "detalhe": "Na mercearia, escolha nos oito corredores ou carregue um dos cinco exemplos prontos. Sêo 144 ingredientes de 12 projetos de agentes."
         },
         {
           "titulo": "Baixar .md",
@@ -56,7 +56,7 @@
     {
       "tipo": "passos",
       "titulo": "O que há no arquivo",
-      "sub": "A página monta uma lista de trabalho; ela não instala funcionalidades.",
+      "sub": "A página monta uma lista de trabalho; ela nêo instala funcionalidades.",
       "passos": [
         {
           "titulo": "Cinco pontos de partida",
@@ -69,14 +69,14 @@
           "titulo": "Mais dois exemplos",
           "sub": "local e voz",
           "texto": [
-            "100% local e privado: 10 itens (✅ 5, 🟡 1, ➕ 4). Casa inteligente com voz: 12 (✅ 2, 🟡 0, ➕ 10). Os cinco arquivos estão na pasta exemplos/ do repositório."
+            "100% local e privado: 10 itens (✅ 5, 🟡 1, ➕ 4). Casa inteligente com voz: 12 (✅ 2, 🟡 0, ➕ 10). Os cinco arquivos estêo na pasta exemplos/ do repositório."
           ]
         },
         {
           "titulo": "Legenda",
           "sub": "✅ 🟡 ➕",
           "texto": [
-            "✅ já existe e cita o arquivo real, como intelecto/canais/telegram.py; 🟡 existe em parte e diz o que falta; ➕ não existe ainda e aponta a peça em que o agente pode acrescentar código."
+            "✅ já existe e cita o arquivo real, como intelecto/canais/telegram.py; 🟡 existe em parte e diz o que falta; ➕ nêo existe ainda e aponta a peça em que o agente pode acrescentar código."
           ]
         },
         {
@@ -91,7 +91,7 @@
     {
       "tipo": "codigo",
       "titulo": "Abra um exemplo e entregue o plano",
-      "sub": "A primeira prova só lê o arquivo e não usa agente. A segunda é opcional e usa sua assinatura ou créditos do agente.",
+      "sub": "A primeira prova só lê o arquivo e nêo usa agente. A segunda é opcional e usa sua assinatura ou créditos do agente.",
       "blocos": [
         {
           "rot": "Terminal · ler o exemplo sem custo",
@@ -124,15 +124,15 @@
       "tipo": "texto",
       "titulo": "Quem faz o quê",
       "paragrafos": [
-        "A mercearia cria o plano em Markdown. O agente de programação faz o código dos itens 🟡 e ➕; você precisa conferir o que ele fez. Isso usa a sua assinatura ou créditos do agente. Mais seguro: rode o agente na caixa-do-agente e aplique ao original só o patch revisado.",
+        "A mercearia cria o plano em Markdown. O agente de programaçêo faz o código dos itens 🟡 e ➕; você precisa conferir o que ele fez. Isso usa a sua assinatura ou créditos do agente. Mais seguro: rode o agente na caixa-do-agente e aplique ao original só o patch revisado.",
         "Para um arquivo baixado da mercearia, copie <code>~/Downloads/meu-assistente.md</code> para <code>~/intelecto-v2/</code>. Se você usar o exemplo do repositório, o bloco acima faz a cópia sem download.",
-        "Depois da mercearia: a versão 2.1 do INTELECTO já traz seis recursos avançados prontos e testados (web longe da memória, citação conferida, tarefa longa, rotinas, cérebro reserva e desfazer). Veja os seis rodando com <code>python3 -m intelecto avancado</code>. Eles ainda não estão ligados à conversa; peça ao agente para ligar um por vez, com teste."
+        "Depois da mercearia: a versêo 2.1 do INTELECTO já traz seis recursos avançados prontos e testados (web longe da memória, citaçêo conferida, tarefa longa, rotinas, cérebro reserva e desfazer). Veja os seis rodando com <code>python3 -m intelecto avancado</code>. Eles ainda nêo estêo ligados à conversa; peça ao agente para ligar um por vez, com teste."
       ]
     },
     {
       "tipo": "pratica",
       "titulo": "Faça em dois níveis",
-      "sub": "A primeira prática não precisa de agente, Docker ou pagamento.",
+      "sub": "A primeira prática nêo precisa de agente, Docker ou pagamento.",
       "exercicios": [
         {
           "id": "1",
@@ -170,7 +170,7 @@
           "p": "Por que entregar um item por vez e testar antes do próximo?",
           "opcoes": [
             "Para saber qual mudança passou e corrigir falhas antes de seguir",
-            "Para que o agente não precise ler as regras do arquivo",
+            "Para que o agente nêo precise ler as regras do arquivo",
             "Para trocar os testes por uma resposta bem escrita"
           ],
           "certa": 0,
@@ -185,7 +185,7 @@
             "Dentro do carrinho do navegador, após exportar"
           ],
           "certa": 0,
-          "explica": "O item ✅ cita o arquivo do INTELECTO que já implementa a função, como intelecto/canais/telegram.py.",
+          "explica": "O item ✅ cita o arquivo do INTELECTO que já implementa a funçêo, como intelecto/canais/telegram.py.",
           "ref": "passos"
         }
       ]
@@ -195,8 +195,8 @@
       "titulo": "Leve desta aula",
       "itens": [
         {
-          "t": "Plano, não instalação",
-          "texto": "A mercearia exporta meu-assistente.md com escolhas e marcadores; o arquivo não instala nada."
+          "t": "Plano, nêo instalaçêo",
+          "texto": "A mercearia exporta meu-assistente.md com escolhas e marcadores; o arquivo nêo instala nada."
         },
         {
           "t": "Um item por vez",

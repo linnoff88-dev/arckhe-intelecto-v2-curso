@@ -5,7 +5,7 @@
   "titulo": "A caixa-do-agente no seu projeto",
   "titulo_curto": "Caixa do projeto",
   "minutos": 20,
-  "lead": "Você precisa do Docker instalado na aula 6; só as aulas 6 e 7 pedem Docker. Aqui, a caixa-do-agente trabalha numa cópia do projeto. Faça uma mudança pequena sem chave, leia o patch e decida se aplica. Você também aprende como deixar agentes trabalharem numa cópia, em um exemplo opcional não executado neste curso.",
+  "lead": "Você precisa do Docker instalado na aula 6; só as aulas 6 e 7 pedem Docker. Aqui, a caixa-do-agente trabalha numa cópia do projeto. Faça uma mudança pequena sem chave, leia o patch e decida se aplica. Você também aprende como deixar agentes trabalharem numa cópia, em um exemplo opcional nêo executado neste curso.",
   "objetivo": "Criar e ler um patch sem chave, aplicar a mudança revisada no projeto e desfazê-la.",
   "competencias": [
     "caixa-projeto-compreender",
@@ -40,7 +40,7 @@
         },
         {
           "titulo": "2 · Roda",
-          "sub": "sem rede por padrão",
+          "sub": "sem rede por padrêo",
           "icone": "caixa",
           "detalhe": "Comando ou agente trabalha na cópia, com limites de memória, CPU e tempo. Agente de nuvem precisa de --rede e da chave dele; o que estiver na cópia pode sair pela rede."
         },
@@ -52,12 +52,12 @@
         },
         {
           "titulo": "4 · Você decide",
-          "sub": "aplicar ou não",
+          "sub": "aplicar ou nêo",
           "icone": "usuario",
           "detalhe": "Para levar exatamente o que você leu, use patch -p1 no projeto. --aplicar roda tudo de novo, salva outro patch e pergunta antes de copiar; com agente, a nova rodada pode mudar o resultado."
         }
       ],
-      "legenda": "Clique em cada parte para ver sua função."
+      "legenda": "Clique em cada parte para ver sua funçêo."
     },
     {
       "tipo": "passos",
@@ -69,7 +69,7 @@
           "sub": "maquete",
           "texto": [
             "O fluxo cria → roda → destrói usa uma cópia: .env, chaves .pem e ~/.ssh ficam fora. A imagem Docker é o molde da caixa; sem --aplicar, o original fica intacto. Há teto de memória, CPU e tempo.",
-            "Com --rede, a caixa ganha acesso à rede. Com --env ANTHROPIC_API_KEY, só essa chave entra. O comando opcional com agente usa sua chave e pode enviar o conteúdo da cópia ao serviço do agente; não foi executado neste curso. --dangerously-skip-permissions desliga as perguntas internas do agente na cópia. Confira o patch antes de aplicar.",
+            "Com --rede, a caixa ganha acesso à rede. Com --env ANTHROPIC_API_KEY, só essa chave entra. O comando opcional com agente usa sua chave e pode enviar o conteúdo da cópia ao serviço do agente; nêo foi executado neste curso. --dangerously-skip-permissions desliga as perguntas internas do agente na cópia. Confira o patch antes de aplicar.",
             "No macOS, a caixa.sh também precisa do comando timeout: instale coreutils com brew install coreutils, conforme o README do kit."
           ]
         },
@@ -78,21 +78,21 @@
           "sub": "recibo do trabalho",
           "texto": [
             "Patch é um arquivo de texto com as mudanças. O .patch fica na pasta de onde você rodou caixa.sh, ou na pasta indicada por --patch PASTA. Leia com less (aperte q para sair) antes de aplicar. Em patch -p1, o -p1 tira o primeiro pedaço do caminho, “antes/” ou “trabalho/”, para casar com o arquivo da sua pasta. Use o nome exato mostrado pela caixa.",
-            "Para arquivo novo, a linha antes/ no cabeçalho do patch pode mostrar 1969; ela representa a ausência do arquivo antes da execução."
+            "Para arquivo novo, a linha antes/ no cabeçalho do patch pode mostrar 1969; ela representa a ausência do arquivo antes da execuçêo."
           ]
         },
         {
           "titulo": "auditar.py",
           "sub": "nota de 0 a 10",
           "texto": [
-            "O auditor lê Claude Code, Codex e DeepSeek Harness instalados no computador, além do projeto. Harness é o programa que roda comandos do modelo; sandbox é o limite ao que ele alcança. Sem nenhum desses programas, a nota sai baixa e isso é normal; ela não mede a inteligência da IA."
+            "O auditor lê Claude Code, Codex e DeepSeek Harness instalados no computador, além do projeto. Harness é o programa que roda comandos do modelo; sandbox é o limite ao que ele alcança. Sem nenhum desses programas, a nota sai baixa e isso é normal; ela nêo mede a inteligência da IA."
           ]
         },
         {
           "titulo": "Caso real",
           "sub": "INTELECTO v2",
           "texto": [
-            "A primeira prática usa ~/intelecto-v2 e a imagem pública python:3.12-slim; não pede chave nem agente de nuvem. A segunda roda testes numa imagem preparada com pytest, o programa de testes Python. O README do projeto documenta 67 testes passados e 1 pulado em uma medição anterior; confira sua própria saída."
+            "A primeira prática usa ~/intelecto-v2 e a imagem pública python:3.12-slim; nêo pede chave nem agente de nuvem. A segunda roda testes numa imagem preparada com pytest, o programa de testes Python. O README do projeto documenta 67 testes passados e 1 pulado em uma mediçêo anterior; confira sua própria saída."
           ]
         }
       ]
@@ -148,7 +148,7 @@
           "conteudo": "cd ~/caixa-do-agente\npython3 auditar.py ~/intelecto-v2"
         },
         {
-          "rot": "OPCIONAL · exemplo de agente na caixa, não executado neste curso",
+          "rot": "OPCIONAL · exemplo de agente na caixa, nêo executado neste curso",
           "icone": "terminal",
           "conteudo": "cd ~/caixa-do-agente\n./caixa.sh ~/meu-projeto --rede --env ANTHROPIC_API_KEY -- npx -y @anthropic-ai/claude-code -p \"rode os testes\" --dangerously-skip-permissions"
         }
@@ -158,15 +158,15 @@
         "abas": [
           {
             "rot": "Saída real da caixa e nome do patch · 13/11/2026",
-            "html": "<pre>▶ 1/3 CRIAR   cópia de ~/intelecto-v2 (sem segredos)\n  0 arquivo(s) de segredo ficaram de fora\n▶ 2/3 CAIXA   python:3.12-slim · rede desligada · 4g · 2 CPU · 1800s\n  saída do comando: 0\n▶ 3/3 DESTRUIR\n  1 arquivo(s) mudaram dentro da caixa\n  patch salvo (o diff de tudo que mudou): ~/caixa-20261113-005926.patch\n  container apagado · cópia apagada</pre><p>Capturada pela sessão principal em 13/11/2026 com o comando da prática rodado a partir de ~. O nome do patch muda a cada execução.</p>"
+            "html": "<pre>▶ 1/3 CRIAR   cópia de ~/intelecto-v2 (sem segredos)\n  0 arquivo(s) de segredo ficaram de fora\n▶ 2/3 CAIXA   python:3.12-slim · rede desligada · 4g · 2 CPU · 1800s\n  saída do comando: 0\n▶ 3/3 DESTRUIR\n  1 arquivo(s) mudaram dentro da caixa\n  patch salvo (o diff de tudo que mudou): ~/caixa-20261113-005926.patch\n  container apagado · cópia apagada</pre><p>Capturada pela sessêo principal em 13/11/2026 com o comando da prática rodado a partir de ~. O nome do patch muda a cada execuçêo.</p>"
           },
           {
-            "rot": "Conteúdo e aplicação reais do patch · 13/11/2026",
-            "html": "<pre>diff -ruN -x node_modules -x .venv -x __pycache__ -x &#x27;*.pyc&#x27; -x .npm -x .cache -x .git antes/nota.txt trabalho/nota.txt\n--- antes/nota.txt\t1969-12-31 21:00:00.000000000 -0300\n+++ trabalho/nota.txt\t2026-11-13 00:59:26.721454106 -0300\n@@ -0,0 +1 @@\n+teste\n\npatching file nota.txt\n\nteste</pre><p>O diff acima é o patch real completo; abaixo dele, “patching file nota.txt” e “teste” são as saídas reais de aplicar e ler a nota. A data de 1969 no cabeçalho de <code>antes/nota.txt</code> é normal para um arquivo novo: antes da execução ele não existia.</p>"
+            "rot": "Conteúdo e aplicaçêo reais do patch · 13/11/2026",
+            "html": "<pre>diff -ruN -x node_modules -x .venv -x __pycache__ -x &#x27;*.pyc&#x27; -x .npm -x .cache -x .git antes/nota.txt trabalho/nota.txt\n--- antes/nota.txt\t1969-12-31 21:00:00.000000000 -0300\n+++ trabalho/nota.txt\t2026-11-13 00:59:26.721454106 -0300\n@@ -0,0 +1 @@\n+teste\n\npatching file nota.txt\n\nteste</pre><p>O diff acima é o patch real completo; abaixo dele, “patching file nota.txt” e “teste” sêo as saídas reais de aplicar e ler a nota. A data de 1969 no cabeçalho de <code>antes/nota.txt</code> é normal para um arquivo novo: antes da execuçêo ele nêo existia.</p>"
           },
           {
             "rot": "Testes documentados no README anterior",
-            "html": "<pre>67 passed, 1 skipped\n0 arquivo(s) mudaram</pre><p>Estes números são documentados nas fontes, não foram capturados nesta rodada. A quantidade pode mudar no seu projeto.</p>"
+            "html": "<pre>67 passed, 1 skipped\n0 arquivo(s) mudaram</pre><p>Estes números sêo documentados nas fontes, nêo foram capturados nesta rodada. A quantidade pode mudar no seu projeto.</p>"
           }
         ]
       }
@@ -175,7 +175,7 @@
       "tipo": "texto",
       "titulo": "O que faz o exemplo opcional com agente",
       "paragrafos": [
-        "Este exemplo do README da caixa-do-agente não foi executado neste curso. Ele usa a sua chave ANTHROPIC_API_KEY e manda a cópia do projeto pela rede ao serviço do agente. Isso pode consumir a sua assinatura ou créditos do serviço.",
+        "Este exemplo do README da caixa-do-agente nêo foi executado neste curso. Ele usa a sua chave ANTHROPIC_API_KEY e manda a cópia do projeto pela rede ao serviço do agente. Isso pode consumir a sua assinatura ou créditos do serviço.",
         "<code>./caixa.sh ~/meu-projeto</code> copia esse projeto; <code>--rede</code> libera a internet; <code>--env ANTHROPIC_API_KEY</code> põe só essa chave na caixa. Depois de <code>--</code>, <code>npx -y @anthropic-ai/claude-code -p \"rode os testes\"</code> inicia o agente com esse pedido; <code>--dangerously-skip-permissions</code> remove as perguntas internas na cópia. A caixa gera um patch para você revisar antes de aplicar ao original."
       ]
     },
@@ -189,14 +189,14 @@
           "titulo": "Faça a mudança e volte ao original",
           "min": 12,
           "texto": "Na pasta pessoal, rode o comando sem chave da imagem python:3.12-slim usando ~/caixa-do-agente/caixa.sh. Copie o nome do patch impresso. Abra esse arquivo com less, aperte q para sair; entre em ~/intelecto-v2, aplique com patch -p1, confira com cat nota.txt e desfaça com rm nota.txt.",
-          "pronto": "O patch lido contém +teste; patch imprime “patching file nota.txt”; cat mostra “teste”; depois de rm, a nota de prova não fica no original."
+          "pronto": "O patch lido contém +teste; patch imprime “patching file nota.txt”; cat mostra “teste”; depois de rm, a nota de prova nêo fica no original."
         },
         {
           "id": "2",
           "titulo": "Rode os testes em outra caixa",
           "min": 8,
           "texto": "Em ~/intelecto-v2, crie a imagem intelecto-v2-testes com docker build. Depois, em ~/caixa-do-agente, rode caixa.sh com essa imagem e python3 -m pytest -q -p no:cacheprovider. A bateria bash testes/teste.sh do kit é opcional.",
-          "pronto": "O pytest mostra seu resumo de testes e a caixa informa quantos arquivos mudaram; compare com a medição documentada, sem exigir os mesmos números."
+          "pronto": "O pytest mostra seu resumo de testes e a caixa informa quantos arquivos mudaram; compare com a mediçêo documentada, sem exigir os mesmos números."
         }
       ]
     },
@@ -235,7 +235,7 @@
             "A qualidade da resposta do Telegram"
           ],
           "certa": 0,
-          "explica": "O auditor examina o ambiente dos agentes de programação instalados e o projeto. Sem Claude Code, Codex ou DeepSeek Harness, a nota baixa é esperada.",
+          "explica": "O auditor examina o ambiente dos agentes de programaçêo instalados e o projeto. Sem Claude Code, Codex ou DeepSeek Harness, a nota baixa é esperada.",
           "ref": "passos"
         }
       ]
@@ -254,7 +254,7 @@
         },
         {
           "t": "Nota com contexto",
-          "texto": "A nota depende dos programas de agente instalados no computador, não da inteligência do modelo."
+          "texto": "A nota depende dos programas de agente instalados no computador, nêo da inteligência do modelo."
         }
       ]
     },

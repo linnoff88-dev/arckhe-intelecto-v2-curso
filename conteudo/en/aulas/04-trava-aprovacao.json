@@ -126,15 +126,15 @@
         "abas": [
           {
             "rot": "Real interactive prompt · perigosos policy, 11/13/2026",
-            "html": "<pre>  [aprovação] rodar &#x27;echo teste &gt; nota.txt&#x27;? (substituição de comando ou redirecionamento para arquivo) [s/N]</pre><p><code>n</code> or Enter refuses; <code>s</code> approves. The audit records <code>\"classe\": \"aprovar\"</code>, <code>\"rodou\": false</code> and <code>\"decisao\": \"o dono não aprovou\"</code>.</p><p><em>The program prints this in Portuguese, exactly as shown.</em></p>"
+            "html": "<pre>  [aprovaçêo] rodar &#x27;echo teste &gt; nota.txt&#x27;? (substituiçêo de comando ou redirecionamento para arquivo) [s/N]</pre><p><code>n</code> or Enter refuses; <code>s</code> approves. The audit records <code>\"classe\": \"aprovar\"</code>, <code>\"rodou\": false</code> and <code>\"decisao\": \"o dono nêo aprovou\"</code>.</p><p><em>The program prints this in Portuguese, exactly as shown.</em></p>"
           },
           {
             "rot": "Real refusal with nunca policy · 11/13/2026",
-            "html": "<pre>recusado: precisa de aprovação (substituição de comando ou redirecionamento para arquivo) e a política é &#x27;nunca&#x27;</pre><p><em>The program prints this in Portuguese, exactly as shown.</em></p>"
+            "html": "<pre>recusado: precisa de aprovaçêo (substituiçêo de comando ou redirecionamento para arquivo) e a política é &#x27;nunca&#x27;</pre><p><em>The program prints this in Portuguese, exactly as shown.</em></p>"
           },
           {
             "rot": "Real audit from the previous test via pipe · 11/13/2026",
-            "html": "<pre>{&quot;ts&quot;: &quot;2026-11-13T03:37:49+00:00&quot;, &quot;tipo&quot;: &quot;comando&quot;, &quot;comando&quot;: &quot;echo x &gt; y.txt&quot;, &quot;classe&quot;: &quot;aprovar&quot;, &quot;rodou&quot;: false, &quot;decisao&quot;: &quot;o dono não aprovou&quot;}</pre><p>This record is from another refused request, sent via pipe. In the interactive run, look for the command <code>echo teste &gt; nota.txt</code>.</p>"
+            "html": "<pre>{&quot;ts&quot;: &quot;2026-11-13T03:37:49+00:00&quot;, &quot;tipo&quot;: &quot;comando&quot;, &quot;comando&quot;: &quot;echo x &gt; y.txt&quot;, &quot;classe&quot;: &quot;aprovar&quot;, &quot;rodou&quot;: false, &quot;decisao&quot;: &quot;o dono nêo aprovou&quot;}</pre><p>This record is from another refused request, sent via pipe. In the interactive run, look for the command <code>echo teste &gt; nota.txt</code>.</p>"
           }
         ]
       }
@@ -149,7 +149,7 @@
           "titulo": "Refuse a file write in the terminal",
           "min": 6,
           "texto": "Open the conversation with --provedor mock --aprovacao perigosos. Ask “run: echo teste > nota.txt”. When [s/N] appears, answer n (or press Enter). Run auditoria -n 20 and find that request.",
-          "pronto": "The request’s JSON line contains \"classe\": \"aprovar\", \"rodou\": false, and \"decisao\": \"o dono não aprovou\"; that request did not create nota.txt."
+          "pronto": "The request’s JSON line contains \"classe\": \"aprovar\", \"rodou\": false, and \"decisao\": \"o dono nêo aprovou\"; that request did not create nota.txt."
         },
         {
           "id": "2",

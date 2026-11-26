@@ -5,8 +5,8 @@
   "titulo": "Seu Jarvis do seu jeito",
   "titulo_curto": "Do seu jeito",
   "minutos": 14,
-  "lead": "O assistente já conversa, lembra e tem freios. A operação contínua é opcional: no Linux, um serviço pode ligar o bot ao iniciar a sessão. Termine com uma revisão das proteções e escolha só o próximo passo que você vai usar.",
-  "objetivo": "Conferir memória, auditoria e proteção; se usar Telegram no Linux, preparar o serviço do usuário.",
+  "lead": "O assistente já conversa, lembra e tem freios. A operaçêo contínua é opcional: no Linux, um serviço pode ligar o bot ao iniciar a sessêo. Termine com uma revisêo das proteções e escolha só o próximo passo que você vai usar.",
+  "objetivo": "Conferir memória, auditoria e proteçêo; se usar Telegram no Linux, preparar o serviço do usuário.",
   "competencias": [
     "seu-jarvis-compreender",
     "seu-jarvis-praticar"
@@ -29,8 +29,8 @@
   "secoes": [
     {
       "tipo": "diagrama",
-      "titulo": "Sua operação segura",
-      "sub": "O caminho termina com uma conferência, não com um botão mágico.",
+      "titulo": "Sua operaçêo segura",
+      "sub": "O caminho termina com uma conferência, nêo com um botêo mágico.",
       "nos": [
         {
           "titulo": "Identidade e memória",
@@ -40,9 +40,9 @@
         },
         {
           "titulo": "Trava e auditoria",
-          "sub": "sua decisão",
+          "sub": "sua decisêo",
           "icone": "portao",
-          "detalhe": "Mantenha a política de aprovação adequada e leia o histórico de comandos."
+          "detalhe": "Mantenha a política de aprovaçêo adequada e leia o histórico de comandos."
         },
         {
           "titulo": "Caixa por comando",
@@ -63,7 +63,7 @@
           "detalhe": "systemd é o gerenciador de serviços do Linux. O arquivo de serviço do usuário inicia o bot; ajuste os caminhos antes de ativar."
         }
       ],
-      "legenda": "Clique em cada parte para ver sua função."
+      "legenda": "Clique em cada parte para ver sua funçêo."
     },
     {
       "tipo": "passos",
@@ -74,36 +74,36 @@
           "titulo": "Confira estado",
           "sub": "verificar",
           "texto": [
-            "O comando confere instalação, banco, configuração e segredos exigidos pelas opções ativas."
+            "O comando confere instalaçêo, banco, configuraçêo e segredos exigidos pelas opções ativas."
           ]
         },
         {
           "titulo": "Leia registros",
           "sub": "auditoria",
           "texto": [
-            "“Feito” na resposta não é o recibo. auditoria -n 20 imprime linhas JSON: comando é o pedido, classe é livre/aprovar/bloqueado, rodou diz se executou, decisao explica o motivo."
+            "“Feito” na resposta nêo é o recibo. auditoria -n 20 imprime linhas JSON: comando é o pedido, classe é livre/aprovar/bloqueado, rodou diz se executou, decisao explica o motivo."
           ]
         },
         {
           "titulo": "Ative só o necessário",
           "sub": "serviço",
           "texto": [
-            "O serviço de exemplo usa systemd, gerenciador de serviços do Linux, para ligar o Telegram. journalctl mostra os registros desse serviço. Se você usa só o terminal, não precisa instalá-lo."
+            "O serviço de exemplo usa systemd, gerenciador de serviços do Linux, para ligar o Telegram. journalctl mostra os registros desse serviço. Se você usa só o terminal, nêo precisa instalá-lo."
           ]
         },
         {
           "titulo": "Reconheça limites",
           "sub": "evidência",
           "texto": [
-            "Ollama local, Linux e a caixa por comando com Docker foram testados ao vivo. OpenRouter, Telegram ao vivo e macOS não foram testados ao vivo pelo INEMA. Windows só pelo WSL com Ubuntu, também sem teste ao vivo."
+            "Ollama local, Linux e a caixa por comando com Docker foram testados ao vivo. OpenRouter, Telegram ao vivo e macOS nêo foram testados ao vivo pelo INEMA. Windows só pelo WSL com Ubuntu, também sem teste ao vivo."
           ]
         }
       ]
     },
     {
       "tipo": "codigo",
-      "titulo": "Sua revisão final",
-      "sub": "WorkingDirectory e ExecStart são a pasta e o comando que o serviço roda. Confira esses caminhos no arquivo antes de copiar; o exemplo presume o clone em ~/intelecto-v2.",
+      "titulo": "Sua revisêo final",
+      "sub": "WorkingDirectory e ExecStart sêo a pasta e o comando que o serviço roda. Confira esses caminhos no arquivo antes de copiar; o exemplo presume o clone em ~/intelecto-v2.",
       "blocos": [
         {
           "rot": "Terminal · estado, memória e histórico",
@@ -138,7 +138,7 @@
       "exercicios": [
         {
           "id": "1",
-          "titulo": "Faça a revisão",
+          "titulo": "Faça a revisêo",
           "min": 6,
           "texto": "Rode os três comandos de estado e anote qual fato a memória achou e qual comando a auditoria registra.",
           "pronto": "verificar termina em “tudo certo”; se você já usou memória e comandos, as linhas correspondem ao que fez. Histórico vazio também é possível antes do primeiro comando."
@@ -161,11 +161,11 @@
           "p": "Quando o serviço Linux faz sentido?",
           "opcoes": [
             "Quando você usa apenas a demo sem internet",
-            "Quando quer o bot Telegram ativo na sessão",
-            "Quando não tem Python"
+            "Quando quer o bot Telegram ativo na sessêo",
+            "Quando nêo tem Python"
           ],
           "certa": 1,
-          "explica": "O serviço de exemplo inicia o Telegram; o terminal sozinho não exige serviço.",
+          "explica": "O serviço de exemplo inicia o Telegram; o terminal sozinho nêo exige serviço.",
           "ref": "diagrama"
         },
         {
@@ -176,18 +176,18 @@
             "A auditoria"
           ],
           "certa": 2,
-          "explica": "A auditoria registra comando, classe, decisão e se houve execução.",
+          "explica": "A auditoria registra comando, classe, decisêo e se houve execuçêo.",
           "ref": "codigo"
         },
         {
-          "p": "Qual item não tem teste ao vivo do INEMA?",
+          "p": "Qual item nêo tem teste ao vivo do INEMA?",
           "opcoes": [
             "Telegram",
             "Ollama local",
             "A caixa com Docker"
           ],
           "certa": 0,
-          "explica": "Telegram teve teste contra servidor falso, mas não teste ao vivo; Ollama e a caixa tiveram provas reais.",
+          "explica": "Telegram teve teste contra servidor falso, mas nêo teste ao vivo; Ollama e a caixa tiveram provas reais.",
           "ref": "passos"
         }
       ]
@@ -198,11 +198,11 @@
       "itens": [
         {
           "t": "Seu controle",
-          "texto": "Identidade, aprovação, histórico e caixas são escolhas visíveis."
+          "texto": "Identidade, aprovaçêo, histórico e caixas sêo escolhas visíveis."
         },
         {
           "t": "Próximo passo",
-          "texto": "Use o guia da ferramenta específica quando precisar configurar detalhes de serviço ou integração."
+          "texto": "Use o guia da ferramenta específica quando precisar configurar detalhes de serviço ou integraçêo."
         }
       ]
     },

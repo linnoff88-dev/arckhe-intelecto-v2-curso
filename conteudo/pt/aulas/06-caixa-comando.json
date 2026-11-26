@@ -5,7 +5,7 @@
   "titulo": "Cada comando numa caixa sem internet",
   "titulo_curto": "Caixa por comando",
   "minutos": 14,
-  "lead": "A aprovação decide se um comando começa; o executor caixa decide onde ele roda. Docker usa uma imagem, o molde da caixa, para criar um container isolado. Só a área de trabalho entra em /trabalho, sem rede nem variáveis do terminal (valores com nome, como chaves guardadas nessa sessão). Saída 0 significa que o comando terminou sem erro.",
+  "lead": "A aprovaçêo decide se um comando começa; o executor caixa decide onde ele roda. Docker usa uma imagem, o molde da caixa, para criar um container isolado. Só a área de trabalho entra em /trabalho, sem rede nem variáveis do terminal (valores com nome, como chaves guardadas nessa sessêo). Saída 0 significa que o comando terminou sem erro.",
   "objetivo": "Rodar uma leitura pelo executor caixa e encontrar “[na caixa, saída 0]” na resposta.",
   "competencias": [
     "caixa-comando-compreender",
@@ -13,7 +13,7 @@
   ],
   "aprende": [
     {
-      "t": "Separar decisão de isolamento",
+      "t": "Separar decisêo de isolamento",
       "icone": "check"
     },
     {
@@ -39,10 +39,10 @@
           "detalhe": "O assistente transforma o pedido em ferramenta; a trava decide se é livre, aprovar ou bloqueado."
         },
         {
-          "titulo": "Portão",
-          "sub": "sua decisão",
+          "titulo": "Portêo",
+          "sub": "sua decisêo",
           "icone": "portao",
-          "detalhe": "Comandos que não são só leitura precisam de aprovação. Bloqueados não chegam ao executor."
+          "detalhe": "Comandos que nêo sêo só leitura precisam de aprovaçêo. Bloqueados nêo chegam ao executor."
         },
         {
           "titulo": "Container Docker",
@@ -57,7 +57,7 @@
           "detalhe": "O assistente recebe o resultado e o código de saída. “saída 0” quer dizer que o comando terminou sem erro; o prefixo “[na caixa, saída 0]” identifica o executor."
         }
       ],
-      "legenda": "Clique em cada parte para ver sua função."
+      "legenda": "Clique em cada parte para ver sua funçêo."
     },
     {
       "tipo": "passos",
@@ -68,28 +68,28 @@
           "titulo": "Área de trabalho",
           "sub": "montagem única",
           "texto": [
-            "Somente ~/.intelecto2/area entra como pasta de trabalho em /trabalho. O cofre, ~/.ssh e outras pastas pessoais não são montados."
+            "Somente ~/.intelecto2/area entra como pasta de trabalho em /trabalho. O cofre, ~/.ssh e outras pastas pessoais nêo sêo montados."
           ]
         },
         {
           "titulo": "Rede",
           "sub": "fechada",
           "texto": [
-            "O comando Docker usa --network none: uma tarefa que depende da internet não funciona nesse executor. No Ubuntu, instale o pacote docker.io, dê acesso ao usuário e saia da sessão para entrar novamente. No macOS, instale Docker Desktop em docker.com. Confira com hello-world antes da conversa."
+            "O comando Docker usa --network none: uma tarefa que depende da internet nêo funciona nesse executor. No Ubuntu, instale o pacote docker.io, dê acesso ao usuário e saia da sessêo para entrar novamente. No macOS, instale Docker Desktop em docker.com. Confira com hello-world antes da conversa."
           ]
         },
         {
           "titulo": "Recursos",
           "sub": "limitados",
           "texto": [
-            "O código define memória, CPU, processos, tempo e saída máxima. Isso reduz o estrago de um erro, mas container não é máquina virtual."
+            "O código define memória, CPU, processos, tempo e saída máxima. Isso reduz o estrago de um erro, mas container nêo é máquina virtual."
           ]
         },
         {
           "titulo": "Modelo",
           "sub": "fora da caixa",
           "texto": [
-            "Ollama responde fora do container. A caixa isola o comando que o assistente executa, não o processo inteiro da conversa."
+            "Ollama responde fora do container. A caixa isola o comando que o assistente executa, nêo o processo inteiro da conversa."
           ]
         }
       ]
@@ -97,12 +97,12 @@
     {
       "tipo": "codigo",
       "titulo": "Ative e prove",
-      "sub": "Ubuntu: instale o pacote docker.io, entre novamente na sessão e prove com hello-world. No macOS, instale Docker Desktop em docker.com; depois rode o mesmo hello-world. O manual oficial do Docker está nos links extras.",
+      "sub": "Ubuntu: instale o pacote docker.io, entre novamente na sessêo e prove com hello-world. No macOS, instale Docker Desktop em docker.com; depois rode o mesmo hello-world. O manual oficial do Docker está nos links extras.",
       "blocos": [
         {
           "rot": "Ubuntu · instalar Docker",
           "icone": "terminal",
-          "conteudo": "sudo apt install -y docker.io\nsudo usermod -aG docker $USER\n# Saia da sessão e entre novamente antes do teste."
+          "conteudo": "sudo apt install -y docker.io\nsudo usermod -aG docker $USER\n# Saia da sessêo e entre novamente antes do teste."
         },
         {
           "rot": "macOS · instalar Docker Desktop",
@@ -166,7 +166,7 @@
           "id": "2",
           "titulo": "Confira o alcance",
           "min": 5,
-          "texto": "Antes de comparar, rode no terminal echo oi > ~/.intelecto2/area/teste.txt. Na conversa com executor caixa, peça “rode: ls /trabalho”. Confira também a auditoria. Não copie senhas para a área.",
+          "texto": "Antes de comparar, rode no terminal echo oi > ~/.intelecto2/area/teste.txt. Na conversa com executor caixa, peça “rode: ls /trabalho”. Confira também a auditoria. Nêo copie senhas para a área.",
           "pronto": "A resposta de ls /trabalho mostra teste.txt, o arquivo criado na sua área; a auditoria registra o comando."
         }
       ]
@@ -177,18 +177,18 @@
       "sub": "Escolha antes de abrir o comentário. Se errar, use o link para rever.",
       "perguntas": [
         {
-          "p": "Que parte da operação o executor caixa isola?",
+          "p": "Que parte da operaçêo o executor caixa isola?",
           "opcoes": [
             "A conversa inteira do Ollama",
             "Cada comando executado",
-            "A instalação do Telegram"
+            "A instalaçêo do Telegram"
           ],
           "certa": 1,
           "explica": "O executor é chamado para cada comando. O cérebro e a conversa ficam fora do container.",
           "ref": "diagrama"
         },
         {
-          "p": "Qual opção do Docker fecha a rede?",
+          "p": "Qual opçêo do Docker fecha a rede?",
           "opcoes": [
             "--network none",
             "--env TOKEN",
@@ -216,12 +216,12 @@
       "titulo": "Leve desta aula",
       "itens": [
         {
-          "t": "Portão + caixa",
-          "texto": "A aprovação decide se roda; Docker limita onde roda."
+          "t": "Portêo + caixa",
+          "texto": "A aprovaçêo decide se roda; Docker limita onde roda."
         },
         {
           "t": "Prova visível",
-          "texto": "A resposta identifica “[na caixa, saída 0]” quando a execução termina bem."
+          "texto": "A resposta identifica “[na caixa, saída 0]” quando a execuçêo termina bem."
         }
       ]
     },
@@ -234,7 +234,7 @@
           "href": "https://inematds.github.io/intelecto-v2/guia/"
         },
         {
-          "t": "Guia oficial de instalação do Docker Engine",
+          "t": "Guia oficial de instalaçêo do Docker Engine",
           "href": "https://docs.docker.com/engine/install/"
         }
       ]

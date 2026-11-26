@@ -2,7 +2,7 @@
   "slug": "cofre-telegram",
   "num": 5,
   "menu": "Telegram",
-  "titulo": "Cofre, dono e aprovação pelo Telegram",
+  "titulo": "Cofre, dono e aprovaçêo pelo Telegram",
   "titulo_curto": "Telegram",
   "minutos": 15,
   "lead": "Telegram é opcional. @BotFather é a conta oficial do Telegram que cria bots; o token é o código secreto do seu bot, e o id é o número da sua conta. O token fica no cofre; só ids cadastrados podem conversar com o bot. Os testes do projeto usaram servidor falso local.",
@@ -25,7 +25,7 @@
       "icone": "check"
     }
   ],
-  "hero_alt": "Fotografia editorial que representa cofre, dono e aprovação pelo telegram.",
+  "hero_alt": "Fotografia editorial que representa cofre, dono e aprovaçêo pelo telegram.",
   "secoes": [
     {
       "tipo": "diagrama",
@@ -36,13 +36,13 @@
           "titulo": "Token",
           "sub": "cofre cifrado",
           "icone": "cadeado",
-          "detalhe": "No Telegram, abra @BotFather, envie /newbot, escolha nome e identificador e copie o token (código secreto do bot). Guarde-o pelo comando cofre guardar telegram; não cole em arquivo do projeto."
+          "detalhe": "No Telegram, abra @BotFather, envie /newbot, escolha nome e identificador e copie o token (código secreto do bot). Guarde-o pelo comando cofre guardar telegram; nêo cole em arquivo do projeto."
         },
         {
           "titulo": "/id",
           "sub": "descobrir o número",
           "icone": "usuario",
-          "detalhe": "Envie /id ao seu bot. Ele responde “Seu id é [número]. Coloque em telegram_donos no config.json.” O configurar preenche esse mesmo campo sem editar o JSON à mão."
+          "detalhe": "Envie /id ao seu bot. Ele responde “Seu id é [número]. Coloque em telegram_donos no config.json.” O configurar preenche esse mesmo campo sem editar o JSON à mêo."
         },
         {
           "titulo": "Filtro de dono",
@@ -51,13 +51,13 @@
           "detalhe": "Mensagem de outro id é ignorada e anotada na auditoria."
         },
         {
-          "titulo": "Aprovação",
+          "titulo": "Aprovaçêo",
           "sub": "/sim ou /nao",
           "icone": "check",
-          "detalhe": "Quando um comando exige decisão, o bot pergunta e espera a resposta do dono que fez o pedido."
+          "detalhe": "Quando um comando exige decisêo, o bot pergunta e espera a resposta do dono que fez o pedido."
         }
       ],
-      "legenda": "Clique em cada parte para ver sua função."
+      "legenda": "Clique em cada parte para ver sua funçêo."
     },
     {
       "tipo": "passos",
@@ -68,14 +68,14 @@
           "titulo": "Criar bot",
           "sub": "@BotFather",
           "texto": [
-            "Abra @BotFather no Telegram, envie /newbot, escolha um nome e depois um nome de usuário que termina em bot. Copie o token recebido: é o código secreto do bot. Não cole em USER.md, AGENTS.md ou config.json. O @BotFather manda também o link do seu bot, no formato t.me/nome_bot: abra esse link para conversar com ele."
+            "Abra @BotFather no Telegram, envie /newbot, escolha um nome e depois um nome de usuário que termina em bot. Copie o token recebido: é o código secreto do bot. Nêo cole em USER.md, AGENTS.md ou config.json. O @BotFather manda também o link do seu bot, no formato t.me/nome_bot: abra esse link para conversar com ele."
           ]
         },
         {
           "titulo": "Guardar segredo",
           "sub": "cofre",
           "texto": [
-            "O comando guardar telegram pede o token sem exibi-lo. O arquivo de configuração guarda os ids, não o token."
+            "O comando guardar telegram pede o token sem exibi-lo. O arquivo de configuraçêo guarda os ids, nêo o token."
           ]
         },
         {
@@ -89,7 +89,7 @@
           "titulo": "Cadastrar dono",
           "sub": "configurar",
           "texto": [
-            "Informe o id na pergunta de donos e ligue o bot novamente. Teste com outra conta se tiver uma; somente a sua deve receber resposta. Se um comando pedir aprovação, responda /sim ou /nao em até 120 segundos; depois disso o pedido expira e o comando não roda."
+            "Informe o id na pergunta de donos e ligue o bot novamente. Teste com outra conta se tiver uma; somente a sua deve receber resposta. Se um comando pedir aprovaçêo, responda /sim ou /nao em até 120 segundos; depois disso o pedido expira e o comando nêo roda."
           ]
         }
       ]
@@ -120,7 +120,7 @@
         "abas": [
           {
             "rot": "Estado da evidência",
-            "html": "<p>Os testes automatizados usam servidor Telegram falso: filtro de dono, formato das mensagens e aprovação por /sim. Não houve teste ao vivo do bot pelo INEMA.</p>"
+            "html": "<p>Os testes automatizados usam servidor Telegram falso: filtro de dono, formato das mensagens e aprovaçêo por /sim. Nêo houve teste ao vivo do bot pelo INEMA.</p>"
           }
         ]
       }
@@ -128,21 +128,21 @@
     {
       "tipo": "pratica",
       "titulo": "Verifique quem manda",
-      "sub": "Opcional. Depende do seu bot e da sua conta; esta integração não foi testada ao vivo pelo INEMA.",
+      "sub": "Opcional. Depende do seu bot e da sua conta; esta integraçêo nêo foi testada ao vivo pelo INEMA.",
       "exercicios": [
         {
           "id": "1",
           "titulo": "Conclua o cadastro",
           "min": 8,
-          "texto": "Se usar Telegram, obtenha /id, coloque o número em configurar e ligue novamente. Se não usar, pule sem bloquear o restante do curso.",
-          "pronto": "O bot responde ao seu id; uma outra conta não recebe resposta, se você puder testar com ela."
+          "texto": "Se usar Telegram, obtenha /id, coloque o número em configurar e ligue novamente. Se nêo usar, pule sem bloquear o restante do curso.",
+          "pronto": "O bot responde ao seu id; uma outra conta nêo recebe resposta, se você puder testar com ela."
         },
         {
           "id": "2",
-          "titulo": "Confira uma aprovação",
+          "titulo": "Confira uma aprovaçêo",
           "min": 5,
-          "texto": "No chat com o seu bot, mande “rode: echo teste > nota.txt”. Isso pede aprovação porque grava arquivo. Responda /nao primeiro; só use /sim se você quiser mesmo criar o arquivo. A aprovação expira após 120 segundos sem /sim ou /nao.",
-          "pronto": "A auditoria registra a decisão e o comando não roda após /nao."
+          "texto": "No chat com o seu bot, mande “rode: echo teste > nota.txt”. Isso pede aprovaçêo porque grava arquivo. Responda /nao primeiro; só use /sim se você quiser mesmo criar o arquivo. A aprovaçêo expira após 120 segundos sem /sim ou /nao.",
+          "pronto": "A auditoria registra a decisêo e o comando nêo roda após /nao."
         }
       ]
     },
@@ -181,7 +181,7 @@
             "Testes com servidor falso local"
           ],
           "certa": 2,
-          "explica": "A integração foi testada contra servidor falso, não ao vivo. O aluno precisa verificar com seu próprio bot.",
+          "explica": "A integraçêo foi testada contra servidor falso, nêo ao vivo. O aluno precisa verificar com seu próprio bot.",
           "ref": "codigo"
         }
       ]
@@ -192,11 +192,11 @@
       "itens": [
         {
           "t": "Token separado",
-          "texto": "O token fica no cofre; o id fica na configuração."
+          "texto": "O token fica no cofre; o id fica na configuraçêo."
         },
         {
           "t": "Limite da prova",
-          "texto": "O teste automatizado não comprova operação ao vivo no Telegram."
+          "texto": "O teste automatizado nêo comprova operaçêo ao vivo no Telegram."
         }
       ]
     },

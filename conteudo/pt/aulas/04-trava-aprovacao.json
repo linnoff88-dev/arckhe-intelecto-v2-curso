@@ -5,8 +5,8 @@
   "titulo": "A trava: roda, pergunta ou recusa",
   "titulo_curto": "A trava",
   "minutos": 16,
-  "lead": "Um comando de leitura não precisa da mesma decisão que um comando que grava arquivo. A trava classifica antes de executar; a auditoria mostra o que rodou e o que foi recusado. A política escolhida muda quando o assistente pergunta: perigosos, sempre ou nunca.",
-  "objetivo": "Identificar as três classes de comando e conferir um pedido recusado e um pedido de aprovação na auditoria.",
+  "lead": "Um comando de leitura nêo precisa da mesma decisêo que um comando que grava arquivo. A trava classifica antes de executar; a auditoria mostra o que rodou e o que foi recusado. A política escolhida muda quando o assistente pergunta: perigosos, sempre ou nunca.",
+  "objetivo": "Identificar as três classes de comando e conferir um pedido recusado e um pedido de aprovaçêo na auditoria.",
   "competencias": [
     "trava-aprovacao-compreender",
     "trava-aprovacao-praticar"
@@ -30,13 +30,13 @@
     {
       "tipo": "diagrama",
       "titulo": "Três destinos para um comando",
-      "sub": "A classificação acontece antes da execução.",
+      "sub": "A classificaçêo acontece antes da execuçêo.",
       "nos": [
         {
           "titulo": "Livre",
           "sub": "só leitura",
           "icone": "check",
-          "detalhe": "Comandos da lista de leitura, como ls, cat e pwd, rodam com a política padrão perigosos.",
+          "detalhe": "Comandos da lista de leitura, como ls, cat e pwd, rodam com a política padrêo perigosos.",
           "itens": [
             {
               "t": "ls → roda",
@@ -46,9 +46,9 @@
         },
         {
           "titulo": "Aprovar",
-          "sub": "precisa da sua decisão",
+          "sub": "precisa da sua decisêo",
           "icone": "portao",
-          "detalhe": "Qualquer comando fora da lista de leitura, ou que grava arquivo, pede OK. Na demo, o dono não aprova.",
+          "detalhe": "Qualquer comando fora da lista de leitura, ou que grava arquivo, pede OK. Na demo, o dono nêo aprova.",
           "itens": [
             {
               "t": "echo teste > nota.txt → pergunta",
@@ -69,26 +69,26 @@
           ]
         }
       ],
-      "legenda": "A classificação não é uma garantia total contra qualquer comando desconhecido; a caixa reduz o alcance quando você precisa executar algo novo."
+      "legenda": "A classificaçêo nêo é uma garantia total contra qualquer comando desconhecido; a caixa reduz o alcance quando você precisa executar algo novo."
     },
     {
       "tipo": "passos",
-      "titulo": "Leia a decisão completa",
+      "titulo": "Leia a decisêo completa",
       "sub": "Clique em cada etapa para ver o que fazer.",
       "passos": [
         {
           "titulo": "Classificar",
           "sub": "antes de agir",
           "texto": [
-            "Só o que está na lista de leitura passa direto. O restante pede aprovação; isso é mais seguro que uma lista curta de palavras proibidas."
+            "Só o que está na lista de leitura passa direto. O restante pede aprovaçêo; isso é mais seguro que uma lista curta de palavras proibidas."
           ]
         },
         {
           "titulo": "Perguntar",
           "sub": "terminal ou celular",
           "texto": [
-            "Na política perigosos (padrão), leitura conhecida como ls ou cat roda sem perguntar; o que tenta gravar pede “rodar …? [s/N]”. Digite n ou Enter para recusar; s aprova. Na política sempre, ele pergunta antes de QUALQUER comando, até ls e cat. Na política nunca, a leitura conhecida roda, mas o que precisaria de aprovação é recusado sem perguntar. Comando bloqueado pela trava não roda em nenhuma política.",
-            "Pipe é quando você manda texto pronto para o programa em vez de digitar no terminal. Nesse caso, o pedido de aprovação é recusado, pois ninguém pode responder à pergunta interativa."
+            "Na política perigosos (padrêo), leitura conhecida como ls ou cat roda sem perguntar; o que tenta gravar pede “rodar …? [s/N]”. Digite n ou Enter para recusar; s aprova. Na política sempre, ele pergunta antes de QUALQUER comando, até ls e cat. Na política nunca, a leitura conhecida roda, mas o que precisaria de aprovaçêo é recusado sem perguntar. Comando bloqueado pela trava nêo roda em nenhuma política.",
+            "Pipe é quando você manda texto pronto para o programa em vez de digitar no terminal. Nesse caso, o pedido de aprovaçêo é recusado, pois ninguém pode responder à pergunta interativa."
           ]
         },
         {
@@ -103,15 +103,15 @@
     {
       "tipo": "codigo",
       "titulo": "Comandos para observar, sem risco",
-      "sub": "Use o cérebro mock para garantir que a ferramenta seja chamada. No terminal interativo, responda n ou Enter. Com llama3.2, pedir um comando pode não chamar a ferramenta.",
+      "sub": "Use o cérebro mock para garantir que a ferramenta seja chamada. No terminal interativo, responda n ou Enter. Com llama3.2, pedir um comando pode nêo chamar a ferramenta.",
       "blocos": [
         {
-          "rot": "Terminal · conversa com cérebro mock e aprovação",
+          "rot": "Terminal · conversa com cérebro mock e aprovaçêo",
           "icone": "terminal",
           "conteudo": "cd ~/intelecto-v2\npython3 -m intelecto conversar --provedor mock --aprovacao perigosos"
         },
         {
-          "rot": "Na conversa · peça uma gravação",
+          "rot": "Na conversa · peça uma gravaçêo",
           "icone": "terminal",
           "conteudo": "rode: echo teste > nota.txt"
         },
@@ -126,15 +126,15 @@
         "abas": [
           {
             "rot": "Pergunta interativa real · política perigosos, 13/11/2026",
-            "html": "<pre>  [aprovação] rodar &#x27;echo teste &gt; nota.txt&#x27;? (substituição de comando ou redirecionamento para arquivo) [s/N]</pre><p><code>n</code> ou Enter recusa; <code>s</code> aprova. A auditoria registra <code>\"classe\": \"aprovar\"</code>, <code>\"rodou\": false</code> e <code>\"decisao\": \"o dono não aprovou\"</code>.</p>"
+            "html": "<pre>  [aprovaçêo] rodar &#x27;echo teste &gt; nota.txt&#x27;? (substituiçêo de comando ou redirecionamento para arquivo) [s/N]</pre><p><code>n</code> ou Enter recusa; <code>s</code> aprova. A auditoria registra <code>\"classe\": \"aprovar\"</code>, <code>\"rodou\": false</code> e <code>\"decisao\": \"o dono nêo aprovou\"</code>.</p>"
           },
           {
             "rot": "Recusa real com política nunca · 13/11/2026",
-            "html": "<pre>recusado: precisa de aprovação (substituição de comando ou redirecionamento para arquivo) e a política é &#x27;nunca&#x27;</pre>"
+            "html": "<pre>recusado: precisa de aprovaçêo (substituiçêo de comando ou redirecionamento para arquivo) e a política é &#x27;nunca&#x27;</pre>"
           },
           {
             "rot": "Auditoria real do ensaio anterior por pipe · 13/11/2026",
-            "html": "<pre>{&quot;ts&quot;: &quot;2026-11-13T03:37:49+00:00&quot;, &quot;tipo&quot;: &quot;comando&quot;, &quot;comando&quot;: &quot;echo x &gt; y.txt&quot;, &quot;classe&quot;: &quot;aprovar&quot;, &quot;rodou&quot;: false, &quot;decisao&quot;: &quot;o dono não aprovou&quot;}</pre><p>Este registro é de outro pedido recusado, enviado por pipe. Na prática interativa, procure o comando <code>echo teste &gt; nota.txt</code>.</p>"
+            "html": "<pre>{&quot;ts&quot;: &quot;2026-11-13T03:37:49+00:00&quot;, &quot;tipo&quot;: &quot;comando&quot;, &quot;comando&quot;: &quot;echo x &gt; y.txt&quot;, &quot;classe&quot;: &quot;aprovar&quot;, &quot;rodou&quot;: false, &quot;decisao&quot;: &quot;o dono nêo aprovou&quot;}</pre><p>Este registro é de outro pedido recusado, enviado por pipe. Na prática interativa, procure o comando <code>echo teste &gt; nota.txt</code>.</p>"
           }
         ]
       }
@@ -146,17 +146,17 @@
       "exercicios": [
         {
           "id": "1",
-          "titulo": "Recuse uma gravação no terminal",
+          "titulo": "Recuse uma gravaçêo no terminal",
           "min": 6,
           "texto": "Abra a conversa com --provedor mock --aprovacao perigosos. Peça “rode: echo teste > nota.txt”. Quando aparecer [s/N], responda n (ou Enter). Rode auditoria -n 20 e localize esse pedido.",
-          "pronto": "A linha JSON do pedido contém \"classe\": \"aprovar\", \"rodou\": false e \"decisao\": \"o dono não aprovou\"; nota.txt não foi criado por esse pedido."
+          "pronto": "A linha JSON do pedido contém \"classe\": \"aprovar\", \"rodou\": false e \"decisao\": \"o dono nêo aprovou\"; nota.txt nêo foi criado por esse pedido."
         },
         {
           "id": "2",
-          "titulo": "Compare com a demonstração",
+          "titulo": "Compare com a demonstraçêo",
           "min": 4,
-          "texto": "Rode python3 -m intelecto demo e identifique as classes no bloco final. A demo usa pasta temporária e não entra na auditoria da sua instalação.",
-          "pronto": "Você aponta livre que rodou, aprovar que não rodou e bloqueado que não rodou."
+          "texto": "Rode python3 -m intelecto demo e identifique as classes no bloco final. A demo usa pasta temporária e nêo entra na auditoria da sua instalaçêo.",
+          "pronto": "Você aponta livre que rodou, aprovar que nêo rodou e bloqueado que nêo rodou."
         }
       ]
     },
@@ -166,25 +166,25 @@
       "sub": "Escolha antes de abrir o comentário. Se errar, use o link para rever.",
       "perguntas": [
         {
-          "p": "Qual comando da demonstração roda sem perguntar?",
+          "p": "Qual comando da demonstraçêo roda sem perguntar?",
           "opcoes": [
             "echo teste > nota.txt",
             "ls",
             "rm -rf /"
           ],
           "certa": 1,
-          "explica": "ls está na lista de leitura. A gravação pede aprovação; apagar a raiz é bloqueado.",
+          "explica": "ls está na lista de leitura. A gravaçêo pede aprovaçêo; apagar a raiz é bloqueado.",
           "ref": "diagrama"
         },
         {
-          "p": "O que a política “nunca” faz com uma ação aprovar?",
+          "p": "O que a política “nunca” faz com uma açêo aprovar?",
           "opcoes": [
             "Roda sem pedir",
-            "Pergunta uma vez e executa por padrão",
-            "Recusa o que precisaria de aprovação"
+            "Pergunta uma vez e executa por padrêo",
+            "Recusa o que precisaria de aprovaçêo"
           ],
           "certa": 2,
-          "explica": "“nunca” significa que ninguém aprova nada além do que só lê: ações de escrita são recusadas, mesmo com o dono presente.",
+          "explica": "“nunca” significa que ninguém aprova nada além do que só lê: ações de escrita sêo recusadas, mesmo com o dono presente.",
           "ref": "passos"
         },
         {
@@ -195,7 +195,7 @@
             "A senha usada pelo cofre"
           ],
           "certa": 0,
-          "explica": "A linha de comando registra classe, decisão e execução. O cofre não publica a senha.",
+          "explica": "A linha de comando registra classe, decisêo e execuçêo. O cofre nêo publica a senha.",
           "ref": "codigo"
         }
       ]
@@ -206,11 +206,11 @@
       "itens": [
         {
           "t": "Regra principal",
-          "texto": "Perigosos é o padrão: leitura conhecida passa; escrita pergunta. Sempre pergunta por todo comando. Nunca recusa o que precisaria de aprovação."
+          "texto": "Perigosos é o padrêo: leitura conhecida passa; escrita pergunta. Sempre pergunta por todo comando. Nunca recusa o que precisaria de aprovaçêo."
         },
         {
           "t": "Prova",
-          "texto": "A auditoria mostra tanto a recusa quanto a execução."
+          "texto": "A auditoria mostra tanto a recusa quanto a execuçêo."
         }
       ]
     },

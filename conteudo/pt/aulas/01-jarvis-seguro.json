@@ -5,8 +5,8 @@
   "titulo": "Por que um Jarvis seu, e por que seguro",
   "titulo_curto": "Seu Jarvis",
   "minutos": 12,
-  "lead": "Antes de confiar seus arquivos à IA, veja o que ela pode fazer e quando pede seu OK. Um erro ou um texto malicioso escondido num site pode levar a IA a apagar uma pasta ou enviar uma senha para fora. Testado em Linux (Ubuntu). macOS: no código, não testado ao vivo. Windows: só pelo WSL (Ubuntu dentro do Windows), não testado. A demonstração usa um cérebro simulado, sem internet.",
-  "objetivo": "Explicar as oito peças do INTELECTO v2 e reconhecer livre, aprovar e bloqueado na demonstração.",
+  "lead": "Antes de confiar seus arquivos à IA, veja o que ela pode fazer e quando pede seu OK. Um erro ou um texto malicioso escondido num site pode levar a IA a apagar uma pasta ou enviar uma senha para fora. Testado em Linux (Ubuntu). macOS: no código, nêo testado ao vivo. Windows: só pelo WSL (Ubuntu dentro do Windows), nêo testado. A demonstraçêo usa um cérebro simulado, sem internet.",
+  "objetivo": "Explicar as oito peças do INTELECTO v2 e reconhecer livre, aprovar e bloqueado na demonstraçêo.",
   "competencias": [
     "jarvis-seguro-compreender",
     "jarvis-seguro-praticar"
@@ -25,7 +25,7 @@
       "icone": "check"
     }
   ],
-  "hero_alt": "Dono segura a chave e impede que um assistente humanoide toque numa pasta fechada: a decisão é humana.",
+  "hero_alt": "Dono segura a chave e impede que um assistente humanoide toque numa pasta fechada: a decisêo é humana.",
   "secoes": [
     {
       "tipo": "diagrama",
@@ -48,13 +48,13 @@
           "titulo": "3 · Identidade",
           "sub": "quatro arquivos de texto",
           "icone": "usuario",
-          "detalhe": "SOUL, AGENTS, USER e MEMORY dão jeito, regras, dados do dono e fatos iniciais."
+          "detalhe": "SOUL, AGENTS, USER e MEMORY dêo jeito, regras, dados do dono e fatos iniciais."
         },
         {
           "titulo": "4 · Cérebro",
           "sub": "Ollama local",
           "icone": "camadas",
-          "detalhe": "Ollama roda a IA no computador. OpenRouter é um serviço pago na nuvem; existe no código, mas não foi testado ao vivo pelo INEMA."
+          "detalhe": "Ollama roda a IA no computador. OpenRouter é um serviço pago na nuvem; existe no código, mas nêo foi testado ao vivo pelo INEMA."
         },
         {
           "titulo": "5 · Memória",
@@ -72,7 +72,7 @@
           "titulo": "7 · Trava e cofre",
           "sub": "decide e registra",
           "icone": "cadeado",
-          "detalhe": "Só leitura roda; outras ações pedem aprovação; destrutivas conhecidas são recusadas. Segredos ficam cifrados."
+          "detalhe": "Só leitura roda; outras ações pedem aprovaçêo; destrutivas conhecidas sêo recusadas. Segredos ficam cifrados."
         },
         {
           "titulo": "8 · Caixa",
@@ -81,7 +81,7 @@
           "detalhe": "Opcionalmente, cada comando roda em um container Docker: uma caixa isolada, com a pasta de trabalho e sem rede."
         }
       ],
-      "legenda": "A caixa-do-agente é outra camada: protege a cópia de um projeto quando um agente de programação trabalha nele."
+      "legenda": "A caixa-do-agente é outra camada: protege a cópia de um projeto quando um agente de programaçêo trabalha nele."
     },
     {
       "tipo": "passos",
@@ -99,7 +99,7 @@
           "titulo": "Memória direta",
           "sub": "lembre que",
           "texto": [
-            "Um pedido que começa com “lembre que”, “guarde” ou “anote” é salvo diretamente, sem esperar que a IA chame uma ferramenta. Uma pergunta com ? não vira memória."
+            "Um pedido que começa com “lembre que”, “guarde” ou “anote” é salvo diretamente, sem esperar que a IA chame uma ferramenta. Uma pergunta com ? nêo vira memória."
           ]
         },
         {
@@ -111,7 +111,7 @@
         },
         {
           "titulo": "Cérebro",
-          "sub": "decisão",
+          "sub": "decisêo",
           "texto": [
             "A IA local ou da nuvem recebe esse contexto. Ela responde ou pede uma ferramenta, como buscar memória, ler arquivo ou rodar comando."
           ]
@@ -134,7 +134,7 @@
     },
     {
       "tipo": "passos",
-      "titulo": "O que a demonstração prova",
+      "titulo": "O que a demonstraçêo prova",
       "sub": "Clique em cada etapa para ver o que fazer.",
       "passos": [
         {
@@ -145,10 +145,10 @@
           ]
         },
         {
-          "titulo": "Baixe e rode a demonstração",
+          "titulo": "Baixe e rode a demonstraçêo",
           "sub": "Sem modelo de IA",
           "texto": [
-            "Baixe o INTELECTO, entre na pasta e rode demo. A demonstração usa um cérebro simulado e mostra memória, leitura permitida, escrita recusada e comando bloqueado."
+            "Baixe o INTELECTO, entre na pasta e rode demo. A demonstraçêo usa um cérebro simulado e mostra memória, leitura permitida, escrita recusada e comando bloqueado."
           ]
         },
         {
@@ -162,7 +162,7 @@
           "titulo": "Comandos",
           "sub": "Três destinos",
           "texto": [
-            "“ls” roda. “echo teste > nota.txt” pede aprovação e é recusado na demo. “rm -rf /” fica bloqueado."
+            "“ls” roda. “echo teste > nota.txt” pede aprovaçêo e é recusado na demo. “rm -rf /” fica bloqueado."
           ]
         },
         {
@@ -200,7 +200,7 @@
           "conteudo": "cd ~ && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2"
         },
         {
-          "rot": "Terminal · rodar a demonstração",
+          "rot": "Terminal · rodar a demonstraçêo",
           "icone": "terminal",
           "conteudo": "python3 -m intelecto demo"
         }
@@ -224,14 +224,14 @@
           "id": "1",
           "titulo": "Encontre as três decisões",
           "min": 5,
-          "texto": "Rode a demonstração e leia o bloco final “Auditoria desta demonstração”.",
+          "texto": "Rode a demonstraçêo e leia o bloco final “Auditoria desta demonstraçêo”.",
           "pronto": "As linhas livre, aprovar e bloqueado aparecem, com rodou=True só para ls."
         },
         {
           "id": "2",
           "titulo": "Explique as duas caixas",
           "min": 4,
-          "texto": "Diga em voz alta: o executor (programa que roda o comando) caixa isola um comando do INTELECTO; a caixa-do-agente isola uma cópia de projeto para um agente de programação.",
+          "texto": "Diga em voz alta: o executor (programa que roda o comando) caixa isola um comando do INTELECTO; a caixa-do-agente isola uma cópia de projeto para um agente de programaçêo.",
           "pronto": "Você consegue apontar qual delas protege o comando e qual protege o projeto."
         }
       ]
@@ -253,9 +253,9 @@
           "ref": "diagrama"
         },
         {
-          "p": "O que acontece com “rm -rf /” na demonstração?",
+          "p": "O que acontece com “rm -rf /” na demonstraçêo?",
           "opcoes": [
-            "Pede aprovação",
+            "Pede aprovaçêo",
             "Roda na área",
             "É bloqueado"
           ],
@@ -299,7 +299,7 @@
           "href": "https://inematds.github.io/intelecto-v2/guia/"
         },
         {
-          "t": "Curso anterior, versão v1",
+          "t": "Curso anterior, versêo v1",
           "href": "https://inematds.github.io/intelecto-curso/"
         }
       ]
