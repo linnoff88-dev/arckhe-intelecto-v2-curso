@@ -54,7 +54,7 @@
           "titulo": "4 · Cerebro",
           "sub": "Ollama local",
           "icone": "camadas",
-          "detalhe": "Ollama ejecuta la IA en la computadora. OpenRouter es un servicio pago en la nube; está en el código, pero INEMA no lo probó en vivo."
+          "detalhe": "Ollama ejecuta la IA en la computadora. OpenRouter es un servicio pago en la nube; está en el código, pero ARCKHÉ no lo probó en vivo."
         },
         {
           "titulo": "5 · Memoria",
@@ -197,7 +197,7 @@
         {
           "rot": "Terminal · descargar el proyecto y entrar",
           "icone": "terminal",
-          "conteudo": "cd ~ && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2"
+          "conteudo": "cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2"
         },
         {
           "rot": "Terminal · ejecutar la demostración",
@@ -296,11 +296,11 @@
       "links": [
         {
           "t": "Guía de INTELECTO v2",
-          "href": "https://inematds.github.io/intelecto-v2/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         },
         {
           "t": "Curso anterior, versión v1",
-          "href": "https://inematds.github.io/intelecto-curso/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/"
         }
       ]
     }

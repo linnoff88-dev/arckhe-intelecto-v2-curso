@@ -1,30 +1,30 @@
 {
   "id": "intelecto-v2-curso",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/intelecto-v2-curso/",
+  "url": "https://linnoff88-dev.github.io/arckhe-/",
   "nome": "Seu Jarvis seguro: INTELECTO v2 e caixa-do-agente",
   "sub": "Seu assistente lembra de você; comandos pedem sua decisêo e projetos podem ser testados numa cópia",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ AI",
+    "href": "https://ARCKHÉ AI/"
   },
   "lado_card": {
     "rot": "Guias do projeto",
     "t": "Continue com as fontes",
     "texto": "O guia do INTELECTO e o guia da caixa trazem os comandos e limites completos.",
     "link": "Abrir o guia do INTELECTO",
-    "href": "https://inematds.github.io/intelecto-v2/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · <a href=\"https://inematds.github.io/intelecto-v2/guia/\">Guia do INTELECTO v2</a> · <a href=\"https://inematds.github.io/caixa-do-agente/guia/\">Guia da caixa-do-agente</a> · <a href=\"https://www.inema.club/cursos/391-seu-jarvis-seguro-intelecto-v2-e-caixa-do-agente-9-aulas/\">Ficha completa deste curso no INEMA.CLUB</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guia do INTELECTO v2</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guia da caixa-do-agente</a> · <a href=\"https://www.ARCKHÉ AI/cursos/391-seu-jarvis-seguro-intelecto-v2-e-caixa-do-agente-9-aulas/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {},
   "inicio": {
-    "kicker": "Curso · INEMA Learning v7.2 · 9 aulas",
+    "kicker": "Curso · ARCKHÉ Learning v7.2 · 9 aulas",
     "titulo": "Seu Jarvis seguro: INTELECTO v2 e caixa-do-agente",
     "lead": "Um erro ou um texto malicioso escondido num site basta para a IA apagar uma pasta ou mandar a sua senha para fora. Aqui você monta um assistente com trava, cofre e aprovaçêo, aprende como deixar agentes trabalharem numa cópia pela caixa e cria um plano do seu jeito na mercearia.",
     "cta": "Começar pela demonstraçêo",
     "cta2": {
       "t": "Abrir o guia do INTELECTO",
-      "href": "https://inematds.github.io/intelecto-v2/guia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
     },
     "capa_alt": "Mesa calma com computador, cofre e o título Seu Jarvis seguro.",
     "numeros": [

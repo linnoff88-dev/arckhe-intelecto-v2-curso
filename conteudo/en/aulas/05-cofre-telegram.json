@@ -120,7 +120,7 @@
         "abas": [
           {
             "rot": "Evidence status",
-            "html": "<p>Automated tests use a fake Telegram server: owner filtering, message format, and approval with /sim. INEMA has not tested the bot live.</p>"
+            "html": "<p>Automated tests use a fake Telegram server: owner filtering, message format, and approval with /sim. ARCKHÉ has not tested the bot live.</p>"
           }
         ]
       }
@@ -128,7 +128,7 @@
     {
       "tipo": "pratica",
       "titulo": "Check who can send messages",
-      "sub": "Optional. It depends on your bot and account; INEMA has not tested this integration live.",
+      "sub": "Optional. It depends on your bot and account; ARCKHÉ has not tested this integration live.",
       "exercicios": [
         {
           "id": "1",
@@ -177,7 +177,7 @@
           "p": "What evidence for Telegram is available in the sources?",
           "opcoes": [
             "Several months of continuous public use",
-            "A live test by INEMA",
+            "A live test by ARCKHÉ",
             "Tests with a local fake server"
           ],
           "certa": 2,
@@ -206,7 +206,7 @@
       "links": [
         {
           "t": "Telegram in the INTELECTO guide",
-          "href": "https://inematds.github.io/intelecto-v2/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         }
       ]
     }

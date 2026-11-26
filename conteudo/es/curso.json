@@ -1,30 +1,30 @@
 {
   "id": "intelecto-v2-curso",
   "lang": "es",
-  "url": "https://inematds.github.io/intelecto-v2-curso/es/",
+  "url": "https://linnoff88-dev.github.io/arckhe-/es/",
   "nome": "Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente",
   "sub": "Tu asistente te recuerda; los comandos te piden decidir y puedes probar los proyectos en una copia",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ AI",
+    "href": "https://ARCKHÉ AI/"
   },
   "lado_card": {
     "rot": "Guías del proyecto",
     "t": "Continúa con las fuentes",
     "texto": "La guía de INTELECTO y la guía de la caja incluyen todos los comandos y límites.",
     "link": "Abrir la guía de INTELECTO",
-    "href": "https://inematds.github.io/intelecto-v2/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.2 · <a href=\"https://inematds.github.io/intelecto-v2/guia/\">Guía de INTELECTO v2</a> · <a href=\"https://inematds.github.io/caixa-do-agente/guia/\">Guía de caixa-do-agente</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guía de INTELECTO v2</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guía de caixa-do-agente</a>",
   "videos": {},
   "inicio": {
-    "kicker": "Curso · INEMA Learning v7.2 · 9 clases",
+    "kicker": "Curso · ARCKHÉ Learning v7.2 · 9 clases",
     "titulo": "Tu Jarvis seguro: INTELECTO v2 y caixa-do-agente",
     "lead": "Un error o un texto malicioso oculto en un sitio basta para que la IA borre una carpeta o envíe tu contraseña fuera. Aquí configuras un asistente con bloqueo, bóveda y aprobación, aprendes a hacer que los agentes trabajen en una copia con la caja y creas un plan a tu medida en la tienda.",
     "cta": "Empezar con la demostración",
     "cta2": {
       "t": "Abrir la guía de INTELECTO",
-      "href": "https://inematds.github.io/intelecto-v2/guia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
     },
     "capa_alt": "Escritorio tranquilo con computadora, bóveda y el título Tu Jarvis seguro.",
     "numeros": [

@@ -95,7 +95,7 @@
           "titulo": "Reconheça limites",
           "sub": "evidência",
           "texto": [
-            "Ollama local, Linux e a caixa por comando com Docker foram testados ao vivo. OpenRouter, Telegram ao vivo e macOS nêo foram testados ao vivo pelo INEMA. Windows só pelo WSL com Ubuntu, também sem teste ao vivo."
+            "Ollama local, Linux e a caixa por comando com Docker foram testados ao vivo. OpenRouter, Telegram ao vivo e macOS nêo foram testados ao vivo pelo ARCKHÉ. Windows só pelo WSL com Ubuntu, também sem teste ao vivo."
           ]
         }
       ]
@@ -180,7 +180,7 @@
           "ref": "codigo"
         },
         {
-          "p": "Qual item nêo tem teste ao vivo do INEMA?",
+          "p": "Qual item nêo tem teste ao vivo do ARCKHÉ?",
           "opcoes": [
             "Telegram",
             "Ollama local",
@@ -212,15 +212,15 @@
       "links": [
         {
           "t": "Guia do INTELECTO v2",
-          "href": "https://inematds.github.io/intelecto-v2/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         },
         {
           "t": "Guia da caixa-do-agente",
-          "href": "https://inematds.github.io/caixa-do-agente/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         },
         {
           "t": "Curso anterior v1",
-          "href": "https://inematds.github.io/intelecto-curso/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/"
         }
       ]
     }

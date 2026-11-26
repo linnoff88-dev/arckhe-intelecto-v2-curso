@@ -210,35 +210,35 @@
       "links": [
         {
           "t": "Abrir la tienda",
-          "href": "https://inematds.github.io/intelecto-v2/guia/mercearia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/mercearia/"
         },
         {
           "t": "Recursos avanzados (v2.1)",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/docs/RECURSOS-AVANCADOS.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/docs/RECURSOS-AVANCADOS.md"
         },
         {
           "t": "Ejemplo de Jarvis en Markdown",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/exemplos/01-jarvis-telegram.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/01-jarvis-telegram.md"
         },
         {
           "t": "Ejemplo de Atendente en Markdown",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/exemplos/02-atendente-negocio.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/02-atendente-negocio.md"
         },
         {
           "t": "Ejemplo de Programador en Markdown",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/exemplos/03-programador-seguro.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/03-programador-seguro.md"
         },
         {
           "t": "Ejemplo Local y privado en Markdown",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/exemplos/04-local-privado.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/04-local-privado.md"
         },
         {
           "t": "Ejemplo de Casa con voz en Markdown",
-          "href": "https://github.com/inematds/intelecto-v2/blob/main/exemplos/05-casa-voz.md"
+          "href": "https://github.com/linnoff88-dev/intelecto-v2/blob/main/exemplos/05-casa-voz.md"
         },
         {
           "t": "Guía de caixa-do-agente",
-          "href": "https://inematds.github.io/caixa-do-agente/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         }
       ]
     }

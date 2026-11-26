@@ -54,7 +54,7 @@
           "titulo": "4 · Brain",
           "sub": "Ollama local",
           "icone": "camadas",
-          "detalhe": "Ollama runs AI on your computer. OpenRouter is a paid cloud service; it’s in the code, but INEMA hasn’t tested it live."
+          "detalhe": "Ollama runs AI on your computer. OpenRouter is a paid cloud service; it’s in the code, but ARCKHÉ hasn’t tested it live."
         },
         {
           "titulo": "5 · Memory",
@@ -197,7 +197,7 @@
         {
           "rot": "Terminal · download the project and go into the folder",
           "icone": "terminal",
-          "conteudo": "cd ~ && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2"
+          "conteudo": "cd ~ && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2"
         },
         {
           "rot": "Terminal · run the demo",
@@ -296,11 +296,11 @@
       "links": [
         {
           "t": "INTELECTO v2 guide",
-          "href": "https://inematds.github.io/intelecto-v2/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         },
         {
           "t": "Previous course, version v1",
-          "href": "https://inematds.github.io/intelecto-curso/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/"
         }
       ]
     }

@@ -120,7 +120,7 @@
         "abas": [
           {
             "rot": "Estado da evidência",
-            "html": "<p>Os testes automatizados usam servidor Telegram falso: filtro de dono, formato das mensagens e aprovaçêo por /sim. Nêo houve teste ao vivo do bot pelo INEMA.</p>"
+            "html": "<p>Os testes automatizados usam servidor Telegram falso: filtro de dono, formato das mensagens e aprovaçêo por /sim. Nêo houve teste ao vivo do bot pelo ARCKHÉ.</p>"
           }
         ]
       }
@@ -128,7 +128,7 @@
     {
       "tipo": "pratica",
       "titulo": "Verifique quem manda",
-      "sub": "Opcional. Depende do seu bot e da sua conta; esta integraçêo nêo foi testada ao vivo pelo INEMA.",
+      "sub": "Opcional. Depende do seu bot e da sua conta; esta integraçêo nêo foi testada ao vivo pelo ARCKHÉ.",
       "exercicios": [
         {
           "id": "1",
@@ -177,7 +177,7 @@
           "p": "Qual é a evidência do Telegram nas fontes?",
           "opcoes": [
             "Uso público contínuo por vários meses",
-            "Teste ao vivo pelo INEMA",
+            "Teste ao vivo pelo ARCKHÉ",
             "Testes com servidor falso local"
           ],
           "certa": 2,
@@ -206,7 +206,7 @@
       "links": [
         {
           "t": "Telegram no guia do INTELECTO",
-          "href": "https://inematds.github.io/intelecto-v2/guia/"
+          "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
         }
       ]
     }
