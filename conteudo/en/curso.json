@@ -1,7 +1,7 @@
 {
   "id": "intelecto-v2-curso",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/arckhe-/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/arckhe-/en/",
   "nome": "Your safe Jarvis: INTELECTO v2 and caixa-do-agente",
   "sub": "Your assistant remembers you; commands ask for your decision, and you can test projects in a copy",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Continue with the sources",
     "texto": "The INTELECTO guide and the caixa guide include all the commands and limits.",
     "link": "Open the INTELECTO guide",
-    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/"
   },
-  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">INTELECTO v2 guide</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">caixa-do-agente guide</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/\">INTELECTO v2 guide</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/\">caixa-do-agente guide</a>",
   "videos": {},
   "inicio": {
     "kicker": "Course · ARCKHÉ Learning v7.2 · 9 lessons",
@@ -24,7 +24,7 @@
     "cta": "Start with the demo",
     "cta2": {
       "t": "Open the INTELECTO guide",
-      "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/"
     },
     "capa_alt": "A calm desk with a computer, a safe, and the title Your Safe Jarvis.",
     "numeros": [

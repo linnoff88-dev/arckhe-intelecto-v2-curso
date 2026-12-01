@@ -1,7 +1,7 @@
 {
   "id": "intelecto-v2-curso",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/arckhe-/",
+  "url": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/arckhe-/",
   "nome": "Seu Jarvis seguro: INTELECTO v2 e caixa-do-agente",
   "sub": "Seu assistente lembra de você; comandos pedem sua decisêo e projetos podem ser testados numa cópia",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Continue com as fontes",
     "texto": "O guia do INTELECTO e o guia da caixa trazem os comandos e limites completos.",
     "link": "Abrir o guia do INTELECTO",
-    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guia do INTELECTO v2</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">Guia da caixa-do-agente</a> · <a href=\"https://www.ARCKHÉ AI/cursos/391-seu-jarvis-seguro-intelecto-v2-e-caixa-do-agente-9-aulas/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/\">Guia do INTELECTO v2</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/\">Guia da caixa-do-agente</a> · <a href=\"https://www.ARCKHÉ AI/cursos/391-seu-jarvis-seguro-intelecto-v2-e-caixa-do-agente-9-aulas/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {},
   "inicio": {
     "kicker": "Curso · ARCKHÉ Learning v7.2 · 9 aulas",
@@ -24,7 +24,7 @@
     "cta": "Começar pela demonstraçêo",
     "cta2": {
       "t": "Abrir o guia do INTELECTO",
-      "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-intelecto-v2-curso/guia/"
     },
     "capa_alt": "Mesa calma com computador, cofre e o título Seu Jarvis seguro.",
     "numeros": [
